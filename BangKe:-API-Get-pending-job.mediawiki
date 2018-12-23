@@ -1,0 +1,14 @@
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "http://localhost:8080/DongXanh/getPendingJobsCaptureAction",
+  "method": "GET",
+  "headers": {
+    "cache-control": "no-cache",
+    "postman-token": "b83f63dd-f2d6-c279-7b43-365f14be1390"
+  }
+}
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
