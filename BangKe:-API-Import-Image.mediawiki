@@ -20,7 +20,7 @@ $.ajax(settings).done(function (response) {
   console.log(response);
 });
 
-2. Import/upload image su dung ajax port body json, image encode base64:
+# 2. Import/upload image su dung ajax port body json, image encode base64:
 
 var settings = {
   "async": true,
