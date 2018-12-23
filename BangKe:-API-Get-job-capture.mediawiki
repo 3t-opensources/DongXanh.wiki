@@ -1,0 +1,14 @@
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "http://localhost:8080/DongXanh/getJobCaptureAction?user_id=2",
+  "method": "GET",
+  "headers": {
+    "cache-control": "no-cache",
+    "postman-token": "88717f1c-44ba-fe4d-c19c-20af605d05f3"
+  }
+}
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
