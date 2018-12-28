@@ -1,0 +1,11 @@
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "http://localhost:8081/DongXanh/badJobCaptureAction?management_id=230",
+  "method": "GET",
+  "headers": {}
+}
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
