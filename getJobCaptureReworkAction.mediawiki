@@ -1,0 +1,13 @@
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "http://localhost:8081/DongXanh/getJobCaptureReworkAction?id=161",
+  "method": "GET",
+  "headers": {
+    "cookie": "JSESSIONID=190D25D8A35607D212CE8DA9272F9E6B"
+  }
+}
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
